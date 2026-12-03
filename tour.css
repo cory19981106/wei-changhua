@@ -1,0 +1,31 @@
+.tourPass{position:absolute;bottom:26px;left:max(6%,(100% - 1140px)/2);display:flex;align-items:stretch;background:#fff9e7;color:#153d38;border-radius:13px;box-shadow:0 5px 0 #123f3940,0 8px 25px #123f392b;overflow:hidden;z-index:3}
+.tourPass button{min-height:64px;font-size:15px;font-weight:750}
+.tourPass #ride{background:var(--pass);padding:0 19px;border-right:2px dashed #21473b52;transition:background .45s}
+.tourPass .turn{width:43px;font:30px/1 Georgia}
+.tourPass button:hover{color:#a13b1a}
+#station{display:grid;text-align:left;align-content:center;line-height:1.5;min-width:143px}
+#station small{font-size:10px;letter-spacing:.17em}
+.meter{position:absolute;bottom:0;left:0;height:4px;width:var(--distance);background:#e66a40;transition:width .6s}
+.riding #ride{box-shadow:inset 0 -5px #19473d}
+.caption #bell{width:auto;padding:0 12px;border:none;border-radius:24px;background:transparent}
+.caption #bell[aria-pressed=true]{color:#ffdb72}
+.night #village{filter:brightness(.83) saturate(.86)}
+.night #village rect[fill="#356563"],.night #village rect[fill="#345a56"],.night #village rect[fill="#36555a"]{fill:#ffd37b}
+#proof{max-height:64vh;object-fit:contain}
+#proof.vertical{width:auto;max-width:100%;margin:auto}
+@media(max-width:760px){
+.hero{min-height:784px}
+.hero .art{bottom:73px}
+#balloon{bottom:196px}
+.tourPass{bottom:14px;left:4%;width:92%;justify-content:space-between}
+.tourPass #ride{padding:0 11px;font-size:13px}
+.tourPass .turn{width:34px}
+#station{min-width:0;font-size:14px;padding:0}
+.caption{bottom:88px}
+.hero .art{mask-image:linear-gradient(transparent,#000 20%,#000 97%,transparent)}
+.hero.night{background:#163e4a}
+}
+@media(max-width:360px){.tourPass .turn{width:25px}.tourPass #ride{padding:0 6px}#station{font-size:13px}}
+@media(min-width:361px) and (max-width:760px){.hero{min-height:747px}.hero .art{height:341px}.hero #balloon{bottom:182px;width:96px}}
+@media(max-width:360px){.hero #film,.hero #go{font-size:14px;padding:10px 8px}.hero #balloon{bottom:182px}}
+@media(min-width:761px) and (max-width:960px){.hero #balloon{left:59%}}

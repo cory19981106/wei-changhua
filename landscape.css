@@ -1,0 +1,111 @@
+body,header{background:#fffaf0;color:#173f38}
+.brand,nav a,.office,.who h1{color:#163f38}
+.draftFlag{background:#f5e8ce;color:#604d32}
+#places{min-height:0;height:clamp(570px,45vw,710px);background:#faf1d8;isolation:isolate}
+#places .art,#places .meadow{position:absolute;inset:0;width:100%;height:100%;margin:0;mask-image:none;pointer-events:none}
+#places .art svg{width:100%;height:100%;margin:0}
+.meadow{z-index:2}
+.composition{height:100%;position:relative;max-width:1200px}
+.composition .who{position:absolute;left:0;top:9%;padding:0;z-index:4}
+.seat{background:#ffcf69;color:#24463a;font-size:16px;padding:4px 17px}
+.office{font-size:clamp(25px,2.6vw,42px);margin:12px 0 0}
+.who h1{font-size:clamp(69px,7vw,118px);margin:5px 0 15px;letter-spacing:.055em}
+.bio{font-size:clamp(13px,1.17vw,18px);margin:0}
+.pending{font-size:13px;margin:4px 0 16px;color:#485d4c}
+.leadLinks .primary,.primary,#feature{background:#15483e}
+.leadLinks .primary:hover,.watchLink:hover{background:#b84d29;color:white}
+.leadLinks a{font-size:16px;padding:10px 20px}
+.watchLink{color:#173f38;background:#fffaf0;border-color:#17493e}
+#places .portrait{position:absolute;left:53%;bottom:21%;top:auto;right:auto;height:min(78%,42vw);width:auto;aspect-ratio:1;transform:translateX(-50%);pointer-events:none;overflow:visible;border-radius:0;z-index:1}
+#places .portrait #headshot{inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;mask-image:none;transform:none;border-radius:50% 50% 0 0}
+#places .originalFace #headshot{clip-path:url(#profileCut);border-radius:0}
+#places #balloon{left:62%;top:4%;bottom:auto;width:clamp(75px,7vw,116px);z-index:4}
+#places #balloon span{display:none}
+.atlas{position:absolute;right:-1%;top:4%;height:64%;width:26%;display:flex;flex-direction:column;align-items:center;z-index:4;pointer-events:none}
+.atlas>b,.atlas .mapnote{background:#fff9e8ed;color:#194337;border-radius:26px;padding:3px 14px;font-size:14px}
+.atlas #map{display:flex;flex:1;min-height:0;width:100%;padding:0;background:transparent;flex-direction:column;align-items:center}
+.atlas #map svg{flex:1;min-height:0;width:100%;filter:drop-shadow(0 4px 2px #18453935);pointer-events:auto}
+.atlas #map svg>rect,.atlas #map svg>g:not(.region),.atlas #map svg>path{display:none}
+.atlas .mapnote{font-size:11px;padding:0 9px}
+.atlas .land{stroke-width:6}
+.atlas .region[aria-pressed=true] .land{stroke:#b24421;stroke-width:9}
+.atlas .region[aria-pressed=true] .townlabel{fill:#aa4023}
+#places .tourPass{bottom:4%;left:max(6%,(100% - 1140px)/2);width:auto}
+#places .tourPass button{min-height:52px}
+#places .caption{bottom:4%;right:6%}
+#places.night :is(.office,.bio,.pending,.who h1){color:#fff6dc}
+#places.night .leadLinks .primary{background:#ffcb65;color:#143f39}
+.local{background:#174639;color:#fffbe8}
+.local #story{padding:20px 0;display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:center}
+.localTitle{grid-row:span 2}
+.localTitle small{color:#ffcf73;font-size:14px}
+.localTitle h3{font:700 clamp(20px,2vw,30px)/1.4 system-ui;margin:3px 0;overflow-wrap:anywhere}
+.localActions{display:flex;align-items:center;gap:8px}
+.localActions button{border:1px solid #ffffff78;border-radius:28px;padding:8px 15px;font-size:15px}
+.localActions .primary{background:#ffcf69;color:#153d38}
+.local #stampStory{margin:0;text-align:right;font-size:13px;color:#f9e9c9;width:fit-content;justify-self:end}
+.priorities{margin-top:28px;gap:12px;background:transparent;border-radius:0}
+.priorities button{border:0;border-radius:17px;background:#f8e6b8;color:#193d35}
+.priorities button:nth-child(2){background:#dce9d1}
+.priorities button:nth-child(3){background:#f6d4bc}
+.priorities button:hover{background:#ffcc84}
+.priorities small,.priorities span{color:#344f3e}
+#series{background:#f4ecd8;color:#153d38}
+#series small:not(#feature small),.related{color:#315c4d}
+#feature .blurb .primary{color:#173f38}
+#feature .thumb em{background:#173f38}
+.extras{display:flex;gap:10px;align-items:center;padding:35px 0 0;flex-wrap:wrap}
+#places .breeze{z-index:3}
+#places .rail,.rail[hidden]{display:none}
+@media(min-width:761px) and (max-width:1020px){
+.composition{width:94%}.composition .who{top:13%}.leadLinks a{font-size:14px;padding:9px 12px}.bio{font-size:12px}
+#places .portrait{left:53%;height:44vw}#places #balloon{left:58%;top:5%;width:77px}
+.atlas{height:56%;right:0;top:8%;width:25%}.atlas>b{font-size:12px}
+}
+@media(max-width:760px){
+#places{height:clamp(600px,120vw,700px)}
+.composition{width:92%}.composition .who{position:static}
+.seat,.office,.who h1,.bio,.pending,.leadLinks{position:absolute;left:0;z-index:5}
+.seat{top:18px;font-size:13px;padding:2px 12px}
+.office{top:50px;font-size:clamp(21px,5.5vw,30px);margin:0}
+.who h1{top:82px;font-size:clamp(49px,13vw,76px);margin:0}
+.bio{top:clamp(147px,38vw,175px);font-size:12px;letter-spacing:0;word-spacing:-.25em}
+.pending{top:clamp(169px,38vw + 22px,197px);font-size:11px;margin:0}
+#places .portrait{left:78%;height:min(55%,76vw);bottom:21%;width:auto}
+#places #balloon{left:auto;right:6%;top:14px;width:clamp(65px,17vw,92px)}
+#places .art svg,#places .meadow{width:172%;margin-left:-65%}
+#places .art{overflow:hidden}
+.atlas{left:-2%;top:clamp(197px,38vw + 50px,226px);width:48%;height:calc(74% - clamp(197px,38vw + 50px,226px));right:auto}
+.atlas>b{font-size:11px;padding:1px 9px}.atlas .mapnote{display:none}
+.atlas #map svg{overflow:visible}
+.leadLinks{top:78%;width:100%;display:flex;justify-content:center;gap:9px}
+.leadLinks a{font-size:15px;padding:8px 11px;flex:1;text-align:center;box-shadow:0 2px 7px #183c3244}
+.leadLinks .primary{border:1px solid #fff5d7}
+#places .tourPass{left:4%;bottom:12px;width:92%;justify-content:space-between}
+#places .tourPass button{min-height:48px}
+#places .caption{bottom:71px;right:50%;transform:translateX(50%);white-space:nowrap;padding:0 5px}
+#places .caption button{height:30px;font-size:11px}
+#places .caption #motion{width:31px}
+.local #story{display:block;padding:15px 0}
+.localTitle h3{font-size:19px}.localTitle small{font-size:12px}
+.localActions{margin:11px 0 5px;gap:5px}.localActions button{font-size:13px;padding:7px 10px}
+.local #stampStory{font-size:12px;margin:7px 0 0}
+.priorities{margin-top:17px;gap:8px}
+}
+#places .breeze{z-index:0}
+.localGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-bottom:14px}
+.localVideos h3{font-size:25px;margin:10px 0}
+.localVideos .episode{border:1px solid #d4d7c9}
+@media(max-width:760px){
+#places .caption{right:4%;bottom:14px;transform:none;padding:3px 5px}
+#places .caption :is(#bell,#light){padding:0 7px}
+#places .tourPass{width:auto;bottom:14px}
+#places .tourPass :is(.turn,#station){display:none}
+#places .tourPass #ride{min-height:36px;padding:0 14px;border:0}
+.leadLinks{top:80%}
+#places .portrait{height:min(56%,85vw);left:77%}
+.atlas{width:51%;left:-3%}
+.atlas .region text{font-size:39px}
+}
+.bio{letter-spacing:.045em}
+@media(max-width:760px){.bio{letter-spacing:0}}
