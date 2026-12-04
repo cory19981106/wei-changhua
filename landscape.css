@@ -147,3 +147,29 @@ details[open]>summary{color:var(--blue)}
 dialog{color:#203d57}
 .trip .fine,.editor .fine{color:#47617b}
 .transport input,.editor progress{accent-color:var(--blue)}
+/* Miniature railway and its alternate map occupy the same place in the scene. */
+.atlas .woodToggle,.woodStage{pointer-events:auto}
+.woodToggle{background:#fffaf0;color:#123e71;border:1px solid #184e7840;box-shadow:0 3px 0 #17477824;border-radius:24px;padding:5px 17px;font-weight:750;font-size:14px;white-space:nowrap}
+.woodToggle:hover,.woodNav button:hover{background:#ffdc8c}
+.atlas.isWood #map,.atlas.isWood>b,.atlas:not(.isWood) .woodStage{display:none}
+.atlas:not(.isWood)>b{font-size:12px;margin-top:4px}
+.woodStage{display:grid;justify-items:center;grid-template-rows:minmax(0,1fr) auto;min-height:0;flex:1;width:100%;position:relative}
+.woodStage canvas{display:block;width:100%;height:100%;object-fit:contain;cursor:grab;touch-action:pan-y;filter:drop-shadow(0 12px 9px #40230e48);outline-offset:-3px}
+.woodStage canvas:active{cursor:grabbing}
+.woodStage canvas:focus-visible{outline:2px solid #075da8}
+.woodNav{display:flex;align-items:center;background:#fff9eb;color:#103d73;border-radius:30px;overflow:hidden;box-shadow:0 3px 0 #12345138}
+.woodNav button{font-weight:800;font-size:20px;min-width:42px;min-height:40px}
+.woodNav .woodTown{font-size:15px}
+.woodStage:after{content:'左右拖曳，旋轉小鎮';position:absolute;top:calc(100% + 5px);font-weight:650;font-size:12px;color:#133d60;background:#fffaf0eb;padding:1px 11px;border-radius:15px;pointer-events:none}
+.night .woodStage canvas{filter:drop-shadow(0 0 12px #ffc67064) drop-shadow(0 9px 8px #0c1927aa)}
+@media(max-width:760px){
+.atlas.isWood{width:54%;left:-4%;top:clamp(194px,38vw + 44px,223px);height:calc(75% - clamp(194px,38vw + 44px,223px))}
+.woodToggle{font-size:12px;padding:3px 11px}
+.woodNav button{min-width:35px;min-height:33px;padding:0 5px}
+.woodNav .woodTown{font-size:13px}
+.woodStage:after{display:none}
+.atlas:not(.isWood)>b{display:none}
+}
+@media(max-width:760px){
+.woodStage:after{display:block;content:'可左右拖曳';top:3px;font-size:10px;padding:0 7px}
+}
